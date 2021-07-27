@@ -1,0 +1,1 @@
+Rüya tabirleri için veritabanı toplama kodunu da yakında paylaşacağım. İnternetteki çoğu sitedeki rüya tabirlerini google bot gibi arayıp toplayan veri tabanına kaydeden uygulaması dileyenler için hazır yapılmış veritabanlarını aktarma konusunda destek oluyoruz.
