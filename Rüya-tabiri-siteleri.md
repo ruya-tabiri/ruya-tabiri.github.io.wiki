@@ -11,3 +11,7 @@ Elbette rüyanıza canlı kişilere yorum yaptırmak isterseniz
 * [Rüya yorumu](https://www.ruyadaruya.com)
 
 Sayfamız yeni rüya siteleri keşfettikçe güncellenecektir.
+
+Rüyalarınızın gerçek kişiler tarafından canlı yorumlanması oldukça önemli. Onun dışında internetteki tabirlere çok güven etmeyiniz. Çoğu birbirinden daha kötü tabir sitelerini burada açıklamayacağız. 
+
+Rüyalarınızı yorumlatmak ve tabirini öğrenmek için ruya.me bir çalışma yapmış [tabir.ruya.me](https://tabir.ruya.me) adresinde bu konuda detaylı çalışmalar var. Üyelik gerektirmeden rüyanızı yazabiliyorsunuz.
