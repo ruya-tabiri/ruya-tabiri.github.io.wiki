@@ -2,8 +2,6 @@ Rüya tabirleri konusuna internette bir çok site vardır. Yine de sizler için 
 
 * [Rüya tabiri](https://ruya-tabiri.github.io)
 * [Rüyada](https://ruyada.github.io)
-* [Rüya.me](https://ruya.me)
-* [Rüyada.me](https://ruyada.me)
 * [Rüyara](https://ruyara.com)
 
 Elbette rüyanıza canlı kişilere yorum yaptırmak isterseniz
