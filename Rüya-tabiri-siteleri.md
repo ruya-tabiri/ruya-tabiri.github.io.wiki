@@ -12,4 +12,6 @@ Sayfamız yeni rüya siteleri keşfettikçe güncellenecektir.
 
 Rüyalarınızın gerçek kişiler tarafından canlı yorumlanması oldukça önemli. Onun dışında internetteki tabirlere çok güven etmeyiniz. Çoğu birbirinden daha kötü tabir sitelerini burada açıklamayacağız. 
 
-Rüyalarınızı yorumlatmak ve tabirini öğrenmek için ruya.me bir çalışma yapmış [tabir.ruya.me](https://tabir.ruya.me) adresinde bu konuda detaylı çalışmalar var. Üyelik gerektirmeden rüyanızı yazabiliyorsunuz.
+Rüyalarınızı yorumlatmak ve tabirini öğrenmek için ruyadaruya.com bir çalışma yapmış [ruyadaruya.com](https://www.ruyadaruya.com) adresinde bu konuda detaylı çalışmalar var. Üyelik gerektirmeden rüyanızı yazabiliyorsunuz.
+
+Aynı şekilde [ruyara.com](https://ruyara.com) yapay zeka rüya yorumlama sitesinde de rüyalarınızı üyelik gerektirmeden canlı kişilere yorumlatabilirsiniz.
